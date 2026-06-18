@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Contact & devis | AquaCurage Pro</title>
+  <meta name="description" content="Contactez AquaCurage Pro pour un devis curage, hydrocurage ou débouchage à Paris 12e. Appelez le 07 83 94 50 21 — réponse rapide 7j/7, formulaire en ligne disponible.">
+  <link rel="canonical" href="https://[DOMAINE]/contact.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2F36">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    body.page-contact .contact-split {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: flex-start;
+    }
+    body.page-contact .contact-info-col {
+      display: grid;
+      gap: var(--sp-6);
+    }
+    body.page-contact .horaires-block {
+      background: var(--c-primary-050);
+      border: 1px solid var(--c-primary-100);
+      border-radius: var(--r-lg);
+      padding: clamp(1.2rem, 2.5vw, 1.8rem);
+    }
+    body.page-contact .horaires-block h3 {
+      font-size: 1.05rem;
+      color: var(--c-dark);
+      margin-bottom: var(--sp-4);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    body.page-contact .horaires-block h3 svg {
+      width: 20px;
+      height: 20px;
+      color: var(--c-primary-600);
+    }
+    body.page-contact .horaires-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    body.page-contact .horaires-table tr td {
+      padding: 0.42rem 0;
+      font-size: 0.92rem;
+    }
+    body.page-contact .horaires-table tr td:first-child {
+      color: var(--c-dark-800);
+      font-weight: 600;
+      font-family: "Sora", sans-serif;
+    }
+    body.page-contact .horaires-table tr td:last-child {
+      text-align: right;
+      color: var(--c-primary-700);
+      font-weight: 700;
+      font-family: "Sora", sans-serif;
+    }
+    body.page-contact .urgence-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 1rem;
+      background: linear-gradient(135deg, var(--c-primary), var(--c-accent));
+      color: #fff;
+      border-radius: var(--r-pill);
+      font-family: "Sora", sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      margin-bottom: var(--sp-3);
+    }
+    body.page-contact .tel-proeminent {
+      background: linear-gradient(135deg, var(--c-dark-900), var(--c-accent) 130%);
+      border-radius: var(--r-lg);
+      padding: clamp(1.4rem, 2.8vw, 2rem);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+      position: relative;
+      overflow: hidden;
+    }
+    body.page-contact .tel-proeminent::before {
+      content: "";
+      position: absolute;
+      right: -12%;
+      top: -30%;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(16,183,201,0.4), transparent 62%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    body.page-contact .tel-proeminent .label {
+      font-family: "Sora", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--c-primary-300);
+    }
+    body.page-contact .tel-proeminent .number {
+      font-family: "Sora", sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.6rem, 1.1rem + 2.5vw, 2.2rem);
+      color: #fff;
+      letter-spacing: 0.03em;
+      line-height: 1;
+    }
+    body.page-contact .tel-proeminent p {
+      color: #b9e3ea;
+      font-size: 0.9rem;
+      margin: 0;
+    }
+    body.page-contact .map-frame {
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      border: 2px solid var(--c-primary-100);
+      box-shadow: var(--sh-md);
+      height: 220px;
+    }
+    body.page-contact .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    @media (max-width: 860px) {
+      body.page-contact .contact-split {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="page-contact">
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="AquaCurage Pro, accueil">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34c6d9"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs>
+        <rect width="64" height="64" rx="16" fill="#0B2F36"/>
+        <path d="M32 12c0 0 14 14 14 23a14 14 0 1 1-28 0c0-9 14-23 14-23z" fill="url(#lm)"/>
+        <path d="M24 36c2.5 2.6 5.5 2.6 8 0s5.5-2.6 8 0" fill="none" stroke="#E6FBFF" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>Aqua<b>Curage</b> Pro<small>Paris 12e · 75</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="nos-services.html">Services</a>
+      <a href="hydrocurage.html">Hydrocurage</a>
+      <a href="debouchage-canalisation.html">Débouchage</a>
+      <a href="curage-canalisation.html">Curage</a>
+      <a href="urgence-assainissement.html">Urgence</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="zones-intervention.html">Zones</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-call nav-tel" href="tel:0783945021">
+        <span class="pulse" aria-hidden="true"></span> 07 83 94 50 21
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile">
+  <a href="index.html">Accueil</a>
+  <a href="nos-services.html">Services</a>
+  <a href="hydrocurage.html">Hydrocurage</a>
+  <a href="debouchage-canalisation.html">Débouchage</a>
+  <a href="curage-canalisation.html">Curage</a>
+  <a href="urgence-assainissement.html">Urgence</a>
+  <a href="tarifs.html">Tarifs</a>
+  <a href="zones-intervention.html">Zones</a>
+  <a href="contact.html" class="active" aria-current="page">Contact</a>
+  <a class="btn btn-primary btn-block" href="tel:0783945021" style="justify-content:center">Appeler le 07 83 94 50 21</a>
+</nav>
+
+<main>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" data-water>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html">Accueil</a>
+        <span class="sep">/</span>
+        <span aria-current="page">Contact &amp; devis</span>
+      </nav>
+      <span class="eyebrow">Nous contacter</span>
+      <h1>Contact &amp; devis</h1>
+      <p>Un problème de canalisation à Paris 12e ? Appelez-nous directement ou remplissez le formulaire — nous vous rappelons sous 30&nbsp;minutes.</p>
+      <div class="hero-actions">
+        <a class="btn btn-call btn-lg" href="tel:0783945021">
+          <span class="pulse" aria-hidden="true"></span>
+          07 83 94 50 21
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#formulaire">
+          Formulaire de devis
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDE REASSURANCE -->
+  <div class="container">
+    <div class="assure-band">
+      <div class="assure-grid" data-stagger="80">
+        <div class="assure-item">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <div>
+            <h3>Rappel sous 30 min</h3>
+            <p>Disponible 7j/7, même le week-end</p>
+          </div>
+        </div>
+        <div class="assure-item">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </span>
+          <div>
+            <h3>Intervention rapide</h3>
+            <p>Déplacement en moins de 2h à Paris 12e</p>
+          </div>
+        </div>
+        <div class="assure-item">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          </span>
+          <div>
+            <h3>Devis gratuit</h3>
+            <p>Sans engagement, prix clair avant travaux</p>
+          </div>
+        </div>
+        <div class="assure-item">
+          <span class="ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div>
+            <h3>Travail garanti</h3>
+            <p>Curage, hydrocurage &amp; débouchage pro</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION PRINCIPALE : TELEPHONE + FORMULAIRE -->
+  <section class="section section--alt" id="formulaire">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Devis &amp; prise de contact</span>
+        <h2>Obtenez votre devis <span class="text-grad">en quelques minutes</span></h2>
+        <p class="lead">Appelez directement ou envoyez-nous votre demande par formulaire. Mohammadi Ezzahraoui et son équipe vous répondent dans les plus brefs délais.</p>
+      </div>
+
+      <div class="contact-split">
+        <!-- COLONNE INFO -->
+        <div class="contact-info-col" data-reveal="left">
+
+          <!-- Téléphone proéminent -->
+          <div class="tel-proeminent">
+            <span class="urgence-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:14px;height:14px"><circle cx="12" cy="12" r="10"/></svg>
+              Disponible maintenant — 7j/7
+            </span>
+            <span class="label">Ligne directe</span>
+            <a class="number" href="tel:0783945021">07 83 94 50 21</a>
+            <p>Urgence, devis, renseignements — un technicien décroche directement.</p>
+            <a class="btn btn-call btn-lg" href="tel:0783945021" style="margin-top:.4rem;align-self:flex-start">
+              <span class="pulse" aria-hidden="true"></span>
+              Appeler maintenant
+            </a>
+          </div>
+
+          <!-- Infos pratiques -->
+          <ul class="info-list">
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <b>Téléphone</b>
+                <a href="tel:0783945021">07 83 94 50 21</a>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <b>Adresse</b>
+                <a href="https://maps.google.com/?q=13+avenue+Daumesnil+75012+Paris" target="_blank" rel="noopener">13 avenue Daumesnil, 75012 Paris</a>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div>
+                <b>E-mail</b>
+                <a href="mailto:[EMAIL]">[EMAIL]</a>
+              </div>
+            </li>
+            <li>
+              <span class="ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <div>
+                <b>Zone d'intervention</b>
+                <span>Paris 12e et alentours (75)</span>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Horaires -->
+          <div class="horaires-block">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Horaires d'intervention
+            </h3>
+            <table class="horaires-table" aria-label="Horaires d'intervention AquaCurage Pro">
+              <tbody>
+                <tr>
+                  <td>Lundi – Vendredi</td>
+                  <td>7h – 20h</td>
+                </tr>
+                <tr>
+                  <td>Samedi</td>
+                  <td>8h – 18h</td>
+                </tr>
+                <tr>
+                  <td>Dimanche</td>
+                  <td>Urgences uniquement</td>
+                </tr>
+                <tr>
+                  <td>Astreinte urgence</td>
+                  <td>24h/24 — 7j/7</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="margin-top:.8rem;font-size:.82rem;color:var(--c-muted)">Pour toute urgence hors horaires, appelez directement le <a href="tel:0783945021" style="color:var(--c-primary-700);font-weight:700">07 83 94 50 21</a>.</p>
+          </div>
+
+          <!-- Plan / localisation -->
+          <div class="map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2625.609!2d2.3726!3d48.8493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e6721f6b6f1f3d%3A0x0!2s13+Avenue+Daumesnil%2C+75012+Paris!5e0!3m2!1sfr!2sfr!4v1700000000000"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation AquaCurage Pro — 13 avenue Daumesnil, 75012 Paris"
+              aria-label="Carte Google Maps : 13 avenue Daumesnil, Paris 12e">
+            </iframe>
+          </div>
+
+        </div>
+
+        <!-- COLONNE FORMULAIRE -->
+        <div class="reveal" data-reveal="right" data-delay="150">
+          <form class="form" action="#" method="post" aria-label="Formulaire de demande de devis">
+            <div class="field">
+              <label for="f-nom">Nom complet <span aria-hidden="true" style="color:var(--c-primary-600)">*</span></label>
+              <input id="f-nom" type="text" name="nom" placeholder="Ex : Marie Dupont" required autocomplete="name">
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="f-tel">Téléphone <span aria-hidden="true" style="color:var(--c-primary-600)">*</span></label>
+                <input id="f-tel" type="tel" name="telephone" placeholder="06 XX XX XX XX" required autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="f-email">E-mail</label>
+                <input id="f-email" type="email" name="email" placeholder="votre@email.fr" autocomplete="email">
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-adresse">Adresse d'intervention</label>
+              <input id="f-adresse" type="text" name="adresse" placeholder="Numéro, rue, code postal, ville" autocomplete="street-address">
+            </div>
+            <div class="field">
+              <label for="f-type">Type de prestation</label>
+              <select id="f-type" name="type">
+                <option value="">— Sélectionnez —</option>
+                <option value="curage">Curage de canalisation</option>
+                <option value="hydrocurage">Hydrocurage haute pression</option>
+                <option value="debouchage">Débouchage</option>
+                <option value="urgence">Urgence assainissement</option>
+                <option value="inspection">Inspection caméra</option>
+                <option value="autre">Autre / Je ne sais pas</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-message">Décrivez votre problème <span aria-hidden="true" style="color:var(--c-primary-600)">*</span></label>
+              <textarea id="f-message" name="message" placeholder="Ex : évier bouché depuis 2 jours, odeurs dans les WC, refoulement de la douche… Plus vous décrivez, plus notre devis sera précis." required></textarea>
+            </div>
+            <button class="btn btn-primary btn-block btn-lg" type="submit">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              Envoyer ma demande de devis
+            </button>
+            <p style="font-size:.82rem;color:var(--c-muted);text-align:center;margin-top:-.4rem">
+              Ou appelez directement : <a href="tel:0783945021" style="color:var(--c-primary-700);font-weight:700">07 83 94 50 21</a> — réponse immédiate
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION IMAGE + POURQUOI NOUS -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="split media-right">
+        <div class="reveal" data-reveal="left">
+          <div class="section-head">
+            <span class="eyebrow">Notre engagement</span>
+            <h2>Pourquoi choisir <span class="text-grad">AquaCurage Pro</span>&nbsp;?</h2>
+            <p class="lead">Spécialistes du curage et du débouchage à Paris 12e, nous intervenons vite, proprement et avec un devis transparent avant toute intervention.</p>
+          </div>
+          <ul class="ticks">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Intervention sous 2h dans Paris 12e et arrondissements voisins</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Devis gratuit par téléphone ou sur place, sans surprise</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Matériel professionnel : hydrocureur haute pression, caméra d'inspection</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Technicien qualifié, travail garanti, rapport d'intervention fourni</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Astreinte urgence 24h/24 — 7j/7, dimanches et jours fériés inclus</span>
+            </li>
+          </ul>
+          <div style="margin-top:var(--sp-6);display:flex;flex-wrap:wrap;gap:var(--sp-4)">
+            <a class="btn btn-primary btn-lg" href="tel:0783945021">
+              <span class="pulse" aria-hidden="true"></span>
+              07 83 94 50 21
+            </a>
+            <a class="btn btn-ghost btn-lg" href="nos-services.html">Nos services</a>
+          </div>
+        </div>
+        <div class="media-col reveal" data-reveal="right" data-delay="100">
+          <span class="media-decor" aria-hidden="true"></span>
+          <div class="img-frame wide">
+            <img src="assets/images/intervention.jpg" alt="Technicien AquaCurage Pro lors d'une intervention de curage à Paris 12e" loading="lazy">
+            <div class="float-badge">
+              <span class="n">7j</span>
+              <small>sur 7<br>disponible</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Avis clients</span>
+        <h2>Ce que disent nos clients à <span class="text-grad">Paris 12e</span></h2>
+        <p>Des dizaines de particuliers et professionnels nous font confiance pour leur curage et débouchage de canalisations.</p>
+      </div>
+      <div class="reviews" data-stagger="100">
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>Intervention en moins d'une heure après mon appel. Canalisation débouchée rapidement et explication claire du problème. Je recommande sans hésiter pour Paris 12e.</blockquote>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">FC</span>
+            <span><b>François C.</b><small>Paris 12e</small></span>
+          </figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>Hydrocurage de mes colonnes d'immeuble réalisé proprement, chantier respecté. Devis clair, pas de mauvaise surprise sur la facture. Professionnel sérieux.</blockquote>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">SB</span>
+            <span><b>Sylvie B.</b><small>Syndic — Paris 11e</small></span>
+          </figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <blockquote>Urgence un dimanche soir, ils ont répondu au téléphone et sont arrivés rapidement. Curage efficace, propre et rapport fourni. Tarif honnête pour une urgence.</blockquote>
+          <figcaption class="who">
+            <span class="avatar" aria-hidden="true">KM</span>
+            <span><b>Karim M.</b><small>Paris 13e</small></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--tint">
+    <div class="container container-narrow">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Vos questions avant de <span class="text-grad">nous contacter</span></h2>
+      </div>
+      <div class="faq reveal" data-delay="100">
+        <details open>
+          <summary>Comment obtenir un devis rapidement ?</summary>
+          <div class="answer">
+            <p>Le moyen le plus rapide est d'appeler directement le <a href="tel:0783945021" style="color:var(--c-primary-700);font-weight:700">07 83 94 50 21</a> — un technicien décroche et peut vous donner une estimation immédiate selon votre situation. Vous pouvez aussi remplir le formulaire ci-dessus : nous vous rappelons sous 30 minutes pour confirmer le devis et l'heure d'intervention.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Intervenez-vous en urgence le soir, le week-end ou les jours fériés ?</summary>
+          <div class="answer">
+            <p>Oui. Nous disposons d'une astreinte urgence 24h/24, 7j/7, y compris les dimanches et jours fériés. En cas d'urgence (refoulement, odeurs, inondation), appelez le <a href="tel:0783945021" style="color:var(--c-primary-700);font-weight:700">07 83 94 50 21</a> directement. Un supplément d'astreinte peut s'appliquer hors horaires normaux — il vous est communiqué avant toute intervention. Consultez notre page <a href="urgence-assainissement.html" style="color:var(--c-primary-700)">Urgence assainissement</a> pour plus d'informations.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Quels types de canalisations et de problèmes prenez-vous en charge ?</summary>
+          <div class="answer">
+            <p>Nous intervenons sur tous types de canalisations : éviers, WC, douches, baignoires, colonnes d'immeuble, réseaux extérieurs. Nos prestations couvrent le <a href="curage-canalisation.html" style="color:var(--c-primary-700)">curage</a>, l'<a href="hydrocurage.html" style="color:var(--c-primary-700)">hydrocurage haute pression</a>, le <a href="debouchage-canalisation.html" style="color:var(--c-primary-700)">débouchage</a> et l'inspection caméra. Consultez nos <a href="nos-services.html" style="color:var(--c-primary-700)">services complets</a> pour le détail.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Quelle est la zone d'intervention d'AquaCurage Pro ?</summary>
+          <div class="answer">
+            <p>Nous sommes basés au 13 avenue Daumesnil, Paris 12e, et intervenons principalement dans le 12e arrondissement et les arrondissements limitrophes (11e, 13e, 14e, 20e). Nous couvrons également d'autres secteurs de Paris intra-muros et la proche banlieue selon disponibilité. Contactez-nous au <a href="tel:0783945021" style="color:var(--c-primary-700);font-weight:700">07 83 94 50 21</a> pour vérifier si votre adresse est couverte. Voir la <a href="zones-intervention.html" style="color:var(--c-primary-700)">page Zones d'intervention</a>.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div class="inner">
+          <div>
+            <span class="badge solid">Devis gratuit &amp; sans engagement</span>
+            <h2>Prêt à résoudre votre problème de canalisation&nbsp;?</h2>
+            <p>Appelez maintenant ou consultez nos <a href="tarifs.html" style="color:var(--c-primary-300);text-decoration:underline">tarifs</a> — intervention rapide à Paris 12e et alentours.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-call btn-lg" href="tel:0783945021">
+              <span class="pulse" aria-hidden="true"></span>
+              07 83 94 50 21
+            </a>
+            <a class="btn btn-ghost btn-lg" href="nos-services.html">Voir nos services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <defs><linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34c6d9"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs>
+            <rect width="64" height="64" rx="16" fill="#06181c"/>
+            <path d="M32 12c0 0 14 14 14 23a14 14 0 1 1-28 0c0-9 14-23 14-23z" fill="url(#lf)"/>
+            <path d="M24 36c2.5 2.6 5.5 2.6 8 0s5.5-2.6 8 0" fill="none" stroke="#E6FBFF" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span>Aqua<b>Curage</b> Pro</span>
+        </a>
+        <p>Curage, hydrocurage et débouchage de canalisations à Paris 12e et alentours. Intervention rapide 7j/7, devis clair et travail garanti.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="nos-services.html">Nos services</a></li>
+          <li><a href="hydrocurage.html">Hydrocurage</a></li>
+          <li><a href="debouchage-canalisation.html">Débouchage</a></li>
+          <li><a href="curage-canalisation.html">Curage</a></li>
+          <li><a href="urgence-assainissement.html">Urgence 7j/7</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="zones-intervention.html">Zones d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <a href="tel:0783945021"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 07 83 94 50 21</a>
+        <a href="https://maps.google.com/?q=13+avenue+Daumesnil+75012+Paris" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 13 avenue Daumesnil, 75012 Paris</a>
+        <a href="mailto:[EMAIL]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> [EMAIL]</a>
+        <p style="margin-top:.8rem;color:#8fbcc4;font-size:.85rem">Zone : Paris 12e &amp; alentours (75)</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> AquaCurage Pro — Responsable de publication : Mohammadi Ezzahraoui. SIRET : [SIRET à compléter].</p>
+      <nav aria-label="Liens légaux">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="contact.html">Contact</a>
+        <a href="zones-intervention.html">Zones</a>
+      </nav>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "AquaCurage Pro",
+    "description": "Curage, hydrocurage et débouchage de canalisations à Paris 12e et alentours. Intervention d'urgence 7j/7.",
+    "image": "https://[DOMAINE]/assets/images/hero.jpg",
+    "url": "https://[DOMAINE]",
+    "telephone": "+33783945021",
+    "email": "[EMAIL]",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "13 avenue Daumesnil",
+      "addressLocality": "Paris",
+      "postalCode": "75012",
+      "addressCountry": "FR"
+    },
+    "areaServed": "Paris 12e et alentours (75)",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "€€"
+  }
+  </script>
+</footer>
+
+<!-- A placer juste avant </body> sur CHAQUE page : barre sticky d'appel mobile -->
+<div class="sticky-call" aria-hidden="false">
+  <a class="btn btn-primary" href="tel:0783945021">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Appeler — 07 83 94 50 21
+  </a>
+</div>
+
+</body>
+</html>

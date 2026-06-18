@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AquaCurage Pro">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34c6d9"/>
+      <stop offset="1" stop-color="#0E7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B2F36"/>
+  <path d="M32 12c0 0 14 14 14 23a14 14 0 1 1-28 0c0-9 14-23 14-23z" fill="url(#g)"/>
+  <path d="M24 36c2.5 2.6 5.5 2.6 8 0s5.5-2.6 8 0" fill="none" stroke="#E6FBFF" stroke-width="3" stroke-linecap="round"/>
+</svg>

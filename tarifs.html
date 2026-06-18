@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Tarifs &amp; devis gratuit | AquaCurage Pro</title>
+  <meta name="description" content="Tarifs de curage, hydrocurage et débouchage à Paris 12e. Devis gratuit, transparence totale, pas de surprise. Appelez le 07 83 94 50 21.">
+  <link rel="canonical" href="https://[DOMAINE]/tarifs.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B2F36">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    /* Scoped body.page-tarifs uniquement */
+    body.page-tarifs .tarif-note {
+      font-size: var(--fs-300);
+      color: var(--c-muted);
+      margin-top: var(--sp-4);
+      text-align: center;
+    }
+    body.page-tarifs .engagements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: var(--sp-5);
+      margin-top: var(--sp-6);
+    }
+    body.page-tarifs .engagement-item {
+      background: var(--c-white);
+      border: 1.5px solid var(--c-line);
+      border-radius: var(--r-lg);
+      padding: var(--sp-5) var(--sp-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+      box-shadow: var(--sh-sm);
+      transition: box-shadow var(--t), transform var(--t);
+    }
+    body.page-tarifs .engagement-item:hover {
+      box-shadow: var(--sh-glow);
+      transform: translateY(-3px);
+    }
+    body.page-tarifs .engagement-item .ico {
+      width: 2.5rem;
+      height: 2.5rem;
+      display: grid;
+      place-items: center;
+      background: var(--c-primary-100);
+      border-radius: var(--r-md);
+      color: var(--c-accent);
+      flex-shrink: 0;
+    }
+    body.page-tarifs .engagement-item h3 {
+      font-family: "Sora", sans-serif;
+      font-size: var(--fs-500);
+      color: var(--c-dark);
+      margin: 0;
+    }
+    body.page-tarifs .engagement-item p {
+      color: var(--c-muted);
+      font-size: var(--fs-300);
+      margin: 0;
+    }
+  </style>
+</head>
+<body class="page-tarifs">
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="AquaCurage Pro, accueil">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34c6d9"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs>
+        <rect width="64" height="64" rx="16" fill="#0B2F36"/>
+        <path d="M32 12c0 0 14 14 14 23a14 14 0 1 1-28 0c0-9 14-23 14-23z" fill="url(#lm)"/>
+        <path d="M24 36c2.5 2.6 5.5 2.6 8 0s5.5-2.6 8 0" fill="none" stroke="#E6FBFF" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>Aqua<b>Curage</b> Pro<small>Paris 12e · 75</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="nos-services.html">Services</a>
+      <a href="hydrocurage.html">Hydrocurage</a>
+      <a href="debouchage-canalisation.html">Débouchage</a>
+      <a href="curage-canalisation.html">Curage</a>
+      <a href="urgence-assainissement.html">Urgence</a>
+      <a href="tarifs.html" class="active" aria-current="page">Tarifs</a>
+      <a href="zones-intervention.html">Zones</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-call nav-tel" href="tel:0783945021">
+        <span class="pulse" aria-hidden="true"></span> 07 83 94 50 21
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile">
+  <a href="index.html">Accueil</a>
+  <a href="nos-services.html">Services</a>
+  <a href="hydrocurage.html">Hydrocurage</a>
+  <a href="debouchage-canalisation.html">Débouchage</a>
+  <a href="curage-canalisation.html">Curage</a>
+  <a href="urgence-assainissement.html">Urgence</a>
+  <a href="tarifs.html" class="active" aria-current="page">Tarifs</a>
+  <a href="zones-intervention.html">Zones</a>
+  <a href="contact.html">Contact</a>
+  <a class="btn btn-primary btn-block" href="tel:0783945021" style="justify-content:center">Appeler le 07 83 94 50 21</a>
+</nav>
+
+<main>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" data-water>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html">Accueil</a>
+        <span class="sep">/</span>
+        <span aria-current="page">Tarifs &amp; devis gratuit</span>
+      </nav>
+      <span class="eyebrow">Transparence totale</span>
+      <h1>Tarifs &amp; devis gratuit</h1>
+      <p class="lead">Des prix clairs, sans surprise et sans frais cachés. Vous recevez un devis écrit avant chaque intervention — aucun engagement sans votre accord.</p>
+      <div class="hero-actions">
+        <a class="btn btn-call btn-lg" href="tel:0783945021">
+          <span class="pulse" aria-hidden="true"></span>
+          Devis gratuit — 07 83 94 50 21
+        </a>
+        <a class="btn btn-ghost btn-lg" href="contact.html">Formulaire de contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDE REASSURANCE -->
+  <div class="container">
+    <div class="assure-band">
+      <div class="assure-grid" data-stagger="80">
+
+        <div class="assure-item">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div><h3>Devis 100 % gratuit</h3><p>Sans engagement, par téléphone ou sur place</p></div>
+        </div>
+
+        <div class="assure-item">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <div><h3>Prix fixé avant travaux</h3><p>Facture conforme au devis accepté, toujours</p></div>
+        </div>
+
+        <div class="assure-item">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <div><h3>Disponible 7j/7</h3><p>Urgence ou planifié, même le week-end</p></div>
+        </div>
+
+        <div class="assure-item">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <div><h3>Travail garanti</h3><p>Résultat vérifié sur site avant départ</p></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- TABLEAU DE TARIFS INDICATIFS -->
+  <section class="section section--alt reveal">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Grille indicative</span>
+        <h2>Nos tarifs de <span class="text-grad">curage &amp; débouchage</span></h2>
+        <p class="lead">Les prix ci-dessous sont des fourchettes indicatives établies pour Paris 12e et sa proche périphérie. Un devis personnalisé vous est remis gratuitement avant toute intervention.</p>
+      </div>
+
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Prestation</th>
+            <th>Description rapide</th>
+            <th>Tarif indicatif</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Débouchage canalisation standard</strong></td>
+            <td>WC, évier, lavabo, baignoire — intervention au furet mécanique</td>
+            <td class="price">à partir de 80 €</td>
+          </tr>
+          <tr>
+            <td><strong>Hydrocurage haute pression</strong></td>
+            <td>Nettoyage intérieur de canalisation au jet haute pression (≤ 50 m)</td>
+            <td class="price">à partir de 150 €</td>
+          </tr>
+          <tr>
+            <td><strong>Curage réseau collectif</strong></td>
+            <td>Réseau privatif ou copropriété — curage complet avec inspection</td>
+            <td class="price">sur devis</td>
+          </tr>
+          <tr>
+            <td><strong>Débouchage urgence (nuit / WE)</strong></td>
+            <td>Intervention d'urgence hors horaires ouvrés</td>
+            <td class="price">à partir de 130 €</td>
+          </tr>
+          <tr>
+            <td><strong>Inspection caméra</strong></td>
+            <td>Diagnostic vidéo endoscopique + rapport photo</td>
+            <td class="price">à partir de 120 €</td>
+          </tr>
+          <tr>
+            <td><strong>Débouchage fosse / bac à graisses</strong></td>
+            <td>Nettoyage et vidange fosse ou bac à graisses (≤ 3 m³)</td>
+            <td class="price">sur devis</td>
+          </tr>
+          <tr>
+            <td><strong>Intervention plomberie urgence</strong></td>
+            <td>Fuite, robinetterie, joint — réparation d'urgence</td>
+            <td class="price">à partir de 90 €</td>
+          </tr>
+        </tbody>
+        <caption>Tarifs indicatifs HT, Paris 12e et alentours (75). Devis personnalisé gratuit avant tout engagement. Les prix peuvent varier selon l'accessibilité, la longueur de réseau et la nature des bouchons.</caption>
+      </table>
+
+      <p class="tarif-note">* TVA au taux applicable. Déplacement inclus dans la zone Paris 12e. Nous consulter pour les communes proches.</p>
+
+      <div style="text-align:center;margin-top:var(--sp-7)">
+        <a class="btn btn-primary btn-lg" href="tel:0783945021">
+          <svg width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Obtenir un devis gratuit — 07 83 94 50 21
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENTS TARIFS -->
+  <section class="section section--tint reveal" data-reveal="zoom">
+    <div class="container-narrow">
+      <div class="section-head center">
+        <span class="eyebrow">Notre promesse</span>
+        <h2>Des engagements <span class="text-grad">sans compromis</span></h2>
+        <p class="lead">AquaCurage Pro s'engage sur la transparence de chaque euro facturé. Pas de frais cachés, pas d'improvisation.</p>
+      </div>
+
+      <div class="engagements-grid" data-stagger="90">
+
+        <div class="engagement-item reveal" data-reveal="left">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h6M9 13h4"/></svg>
+          </span>
+          <h3>Devis écrit gratuit</h3>
+          <p>Vous recevez un devis détaillé avant que nous commencions. Zéro surprise sur la facture finale.</p>
+        </div>
+
+        <div class="engagement-item reveal" data-reveal="zoom">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <h3>Prix bloqué avant travaux</h3>
+          <p>Le montant accepté est le montant facturé. Aucune majoration unilatérale en cours d'intervention.</p>
+        </div>
+
+        <div class="engagement-item reveal" data-reveal="right">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <h3>Résultat garanti sur site</h3>
+          <p>Nous vérifions l'efficacité de l'intervention avant de partir. Vous ne signez la fin de chantier qu'une fois satisfait.</p>
+        </div>
+
+        <div class="engagement-item reveal" data-reveal="left">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </span>
+          <h3>Réponse rapide</h3>
+          <p>Devis par téléphone en moins de 5 minutes. Intervention sous 1h à 4h selon urgence et zone.</p>
+        </div>
+
+        <div class="engagement-item reveal" data-reveal="right">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Conseil honnête</h3>
+          <p>Si votre problème peut être résolu sans intervention lourde, nous vous le disons clairement.</p>
+        </div>
+
+        <div class="engagement-item reveal" data-reveal="zoom">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.3em" height="1.3em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <h3>Interlocuteur unique</h3>
+          <p>Mohammadi Ezzahraoui répond personnellement. Pas de standard, pas de renvoi de poste en poste.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION IMAGE + ARGUMENTS -->
+  <section class="section section--alt reveal">
+    <div class="container">
+      <div class="split media-right">
+        <div class="text-col">
+          <span class="eyebrow">Pourquoi nous choisir</span>
+          <h2>Un tarif juste pour une <span class="text-grad">prestation professionnelle</span></h2>
+          <p>Chez AquaCurage Pro, le prix reflète la qualité réelle du matériel utilisé et du savoir-faire de l'opérateur. Nous n'envoyons pas un technicien débutant avec un furet basique : chaque intervention est menée avec le bon équipement — pompe haute pression, caméra d'inspection, furets électriques — pour un résultat durable.</p>
+          <ul class="ticks">
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Matériel professionnel haute pression</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Diagnostic caméra endoscopique disponible</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Technicien expérimenté, Paris 12e connu</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Intervention propre, sans dégât supplémentaire</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Facture et rapport d'intervention fournis</span>
+            </li>
+          </ul>
+          <div style="margin-top:var(--sp-6)">
+            <a class="btn btn-primary btn-lg" href="tel:0783945021">
+              <svg width="1.1em" height="1.1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Appeler le 07 83 94 50 21
+            </a>
+          </div>
+        </div>
+        <div class="media-col">
+          <span class="media-decor" aria-hidden="true"></span>
+          <div class="img-frame wide">
+            <img src="assets/images/intervention.jpg" alt="Technicien AquaCurage Pro réalisant un hydrocurage haute pression à Paris 12e" loading="lazy">
+            <div class="float-badge">
+              <span class="n">7j/7</span>
+              <small>Disponible</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTES TARIFS FORMULES -->
+  <section class="section section--dark reveal" data-water>
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Formules</span>
+        <h2>Choisissez la formule adaptée</h2>
+        <p class="lead">Particulier ou professionnel, urgence ou contrat récurrent : nous avons la solution qui correspond à votre besoin.</p>
+      </div>
+
+      <div class="price-cards" data-stagger="100">
+
+        <div class="price-card">
+          <h3>Particulier ponctuel</h3>
+          <div class="amount">80 €<small>/intervention</small></div>
+          <ul class="ticks on-dark">
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Débouchage standard</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Devis téléphonique gratuit</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Intervention sous 2 à 4 h</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Facture fournie</span>
+            </li>
+          </ul>
+          <a class="btn btn-ghost" href="tel:0783945021">Appeler pour un devis</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="ribbon">Recommandé</span>
+          <h3>Urgence 7j/7</h3>
+          <div class="amount">130 €<small>/intervention</small></div>
+          <ul class="ticks on-dark">
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Nuit, week-end et jours fériés</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Délai d'intervention sous 1 h</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Hydrocurage si nécessaire</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Rapport + photos sur demande</span>
+            </li>
+          </ul>
+          <a class="btn btn-primary" href="tel:0783945021">
+            <span class="pulse" aria-hidden="true"></span>
+            Urgence — 07 83 94 50 21
+          </a>
+        </div>
+
+        <div class="price-card">
+          <h3>Professionnel / Copro</h3>
+          <div class="amount">Sur devis<small>/contrat</small></div>
+          <ul class="ticks on-dark">
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Curage réseau collectif</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Inspection caméra incluse</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Contrat d'entretien annuel</span>
+            </li>
+            <li>
+              <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Rapport de passage + facture</span>
+            </li>
+          </ul>
+          <a class="btn btn-ghost" href="contact.html">Demander un devis</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="stats" data-stagger="120">
+        <div class="stat">
+          <div class="num"><span data-count="850">0</span><span class="suffix">+</span></div>
+          <p>Interventions réalisées</p>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="4.9">0</span><span class="suffix">/5</span></div>
+          <p>Note moyenne clients</p>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="100">0</span><span class="suffix">%</span></div>
+          <p>Devis gratuits honorés</p>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-count="1">0</span><span class="suffix">h</span></div>
+          <p>Délai max urgence</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="section section--tint reveal">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Ils nous font confiance</span>
+        <h2>Ce que disent nos <span class="text-grad">clients</span></h2>
+      </div>
+
+      <div class="reviews" data-stagger="100">
+
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>Devis clair au téléphone, prix respecté sur la facture. Canalisation débouchée en 45 minutes chrono. Je recommande sans hésiter.</blockquote>
+          <figcaption class="who">
+            <span class="avatar">SC</span>
+            <span><b>Sophie C.</b><small>Paris 12e</small></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>Intervention un dimanche soir, pas de majoration abusive. Prix annoncé = prix payé. Technicien sérieux et efficace.</blockquote>
+          <figcaption class="who">
+            <span class="avatar">TR</span>
+            <span><b>Thomas R.</b><small>Nation, Paris 11e</small></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review">
+          <div class="stars" aria-label="5 sur 5">
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>Curage complet du réseau de notre copropriété. Devis détaillé, travaux nets, aucun supplément. On refera appel à AquaCurage Pro sans hésitation.</blockquote>
+          <figcaption class="who">
+            <span class="avatar">ML</span>
+            <span><b>M. Lebrun</b><small>Syndic, Paris 12e</small></span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt reveal">
+    <div class="container-narrow">
+      <div class="section-head center">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Vos questions sur les <span class="text-grad">tarifs</span></h2>
+      </div>
+
+      <div class="faq">
+
+        <details open>
+          <summary>Le devis est-il vraiment gratuit et sans engagement ?</summary>
+          <div class="answer">
+            <p>Oui, totalement. Vous appelez le <a href="tel:0783945021">07 83 94 50 21</a>, nous évaluons votre problème et vous donnons une fourchette de prix par téléphone. Si une visite est nécessaire, elle est également gratuite. Vous ne payez que si vous acceptez le devis et que nous réalisons l'intervention.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Y a-t-il des frais supplémentaires pour une intervention en urgence ?</summary>
+          <div class="answer">
+            <p>Les interventions le soir, le week-end ou les jours fériés font l'objet d'un tarif d'urgence légèrement supérieur (à partir de 130 € au lieu de 80 €). Ce tarif vous est communiqué clairement avant toute intervention. Pas de mauvaise surprise.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Les tarifs incluent-ils le déplacement ?</summary>
+          <div class="answer">
+            <p>Oui, le déplacement est inclus dans les tarifs annoncés pour Paris 12e et la proche périphérie. Pour les zones plus éloignées, des frais de déplacement peuvent s'appliquer — nous vous l'indiquons systématiquement lors de l'évaluation téléphonique.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Quelles solutions de paiement acceptez-vous ?</summary>
+          <div class="answer">
+            <p>Nous acceptons le paiement en espèces, par virement bancaire ou par chèque. Appelez le <a href="tel:0783945021">07 83 94 50 21</a> pour tout renseignement complémentaire sur les modalités de règlement.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAILLAGE SERVICES -->
+  <section class="section reveal">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">Nos prestations</span>
+        <h2>Tous nos <span class="text-grad">services</span></h2>
+        <p class="lead">Chaque tarif correspond à un service précis. Consultez nos pages dédiées pour comprendre ce que comprend chaque prestation.</p>
+      </div>
+
+      <div class="grid grid-3" data-stagger="80">
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12C12 12 6 9 6 5a6 6 0 0 1 12 0c0 4-6 7-6 7z"/></svg>
+          </span>
+          <h3>Hydrocurage</h3>
+          <p>Nettoyage haute pression de canalisations, réseau collectif ou privé — le plus efficace contre les dépôts tenaces.</p>
+          <a class="more" href="hydrocurage.html">Découvrir <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v4H3zM3 10h4v11H3zM17 10h4v11h-4zM10 10h4v5h-4z"/></svg>
+          </span>
+          <h3>Débouchage canalisation</h3>
+          <p>WC, évier, douche, bac à graisses : intervention rapide au furet ou au jet pour rétablir l'écoulement.</p>
+          <a class="more" href="debouchage-canalisation.html">Découvrir <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </span>
+          <h3>Curage canalisation</h3>
+          <p>Curage complet des conduites : résidus, calcaire, graisses accumulées — un réseau propre qui dure.</p>
+          <a class="more" href="curage-canalisation.html">Découvrir <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </span>
+          <h3>Urgence assainissement</h3>
+          <p>Débordement, refoulement, fuite : disponible 7j/7 pour les situations critiques, délai d'1 heure.</p>
+          <a class="more" href="urgence-assainissement.html">Découvrir <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </span>
+          <h3>Tous nos services</h3>
+          <p>Vue d'ensemble de toutes les prestations AquaCurage Pro — du simple débouchage au contrat d'entretien annuel.</p>
+          <a class="more" href="nos-services.html">Voir tout <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+        <article class="card service-card">
+          <span class="ico" aria-hidden="true">
+            <svg width="1.5em" height="1.5em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <h3>Zones d'intervention</h3>
+          <p>Paris 12e et toute sa périphérie : Vincennes, Saint-Mandé, Charenton, Ivry, Maisons-Alfort et plus.</p>
+          <a class="more" href="zones-intervention.html">Voir les zones <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANDE -->
+  <section class="section section--dark reveal" data-water>
+    <div class="container">
+      <div class="cta-band">
+        <div class="inner">
+          <div>
+            <span class="badge solid">Devis gratuit</span>
+            <h2>Besoin d'un devis maintenant ?</h2>
+            <p>Appelez-nous directement ou laissez un message. Nous répondons sous quelques minutes et intervenons en quelques heures.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-call btn-lg" href="tel:0783945021">
+              <span class="pulse" aria-hidden="true"></span>
+              07 83 94 50 21
+            </a>
+            <a class="btn btn-ghost btn-lg" href="contact.html">Formulaire de contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <defs><linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34c6d9"/><stop offset="1" stop-color="#0E7490"/></linearGradient></defs>
+            <rect width="64" height="64" rx="16" fill="#06181c"/>
+            <path d="M32 12c0 0 14 14 14 23a14 14 0 1 1-28 0c0-9 14-23 14-23z" fill="url(#lf)"/>
+            <path d="M24 36c2.5 2.6 5.5 2.6 8 0s5.5-2.6 8 0" fill="none" stroke="#E6FBFF" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span>Aqua<b>Curage</b> Pro</span>
+        </a>
+        <p>Curage, hydrocurage et débouchage de canalisations à Paris 12e et alentours. Intervention rapide 7j/7, devis clair et travail garanti.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="nos-services.html">Nos services</a></li>
+          <li><a href="hydrocurage.html">Hydrocurage</a></li>
+          <li><a href="debouchage-canalisation.html">Débouchage</a></li>
+          <li><a href="curage-canalisation.html">Curage</a></li>
+          <li><a href="urgence-assainissement.html">Urgence 7j/7</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="zones-intervention.html">Zones d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <a href="tel:0783945021"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 07 83 94 50 21</a>
+        <a href="https://maps.google.com/?q=13+avenue+Daumesnil+75012+Paris" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 13 avenue Daumesnil, 75012 Paris</a>
+        <a href="mailto:[EMAIL]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> [EMAIL]</a>
+        <p style="margin-top:.8rem;color:#8fbcc4;font-size:.85rem">Zone : Paris 12e &amp; alentours (75)</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> AquaCurage Pro — Responsable de publication : Mohammadi Ezzahraoui. SIRET : [SIRET à compléter].</p>
+      <nav aria-label="Liens légaux">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="contact.html">Contact</a>
+        <a href="zones-intervention.html">Zones</a>
+      </nav>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "AquaCurage Pro",
+    "description": "Curage, hydrocurage et débouchage de canalisations à Paris 12e et alentours. Intervention d'urgence 7j/7.",
+    "image": "https://[DOMAINE]/assets/images/hero.jpg",
+    "url": "https://[DOMAINE]",
+    "telephone": "+33783945021",
+    "email": "[EMAIL]",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "13 avenue Daumesnil",
+      "addressLocality": "Paris",
+      "postalCode": "75012",
+      "addressCountry": "FR"
+    },
+    "areaServed": "Paris 12e et alentours (75)",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "€€"
+  }
+  </script>
+</footer>
+
+<!-- Barre sticky d'appel mobile -->
+<div class="sticky-call" aria-hidden="false">
+  <a class="btn btn-primary" href="tel:0783945021">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Appeler — 07 83 94 50 21
+  </a>
+</div>
+
+</body>
+</html>
