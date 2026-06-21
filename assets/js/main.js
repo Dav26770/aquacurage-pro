@@ -191,3 +191,42 @@
   /* ------------------------------------------------------- YEAR helper */
   $$("[data-year]").forEach(function (el) { el.textContent = "2026"; });
 })();
+
+/* ============================================================
+   Renforts confiance & identité (barre utilitaire + footer)
+   Injectés en JS -> présents sur toutes les pages sans toucher au HTML.
+   ============================================================ */
+(function () {
+  "use strict";
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var CHK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+  /* barre de confiance en tête de header */
+  var hdr = $(".site-header");
+  if (hdr && !$(".topbar", hdr)) {
+    var bar = document.createElement("div");
+    bar.className = "topbar";
+    bar.innerHTML = '<div class="container topbar__in">' +
+      '<ul class="topbar__trust">' +
+        '<li>' + CHK + ' Entreprise assurée — RC Pro</li>' +
+        '<li>' + CHK + ' Devis gratuit &amp; tarif annoncé</li>' +
+        '<li>' + CHK + ' Intervention 7j/7 · 24h/24</li>' +
+      '</ul>' +
+      '<div class="topbar__right"><span>Paris 12e &amp; toute l’Île-de-France</span><span class="topbar__sep"></span>' +
+      '<a class="topbar__tel" href="tel:0783945021"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 07 83 94 50 21</a></div>' +
+      '</div>';
+    hdr.insertBefore(bar, hdr.firstChild);
+  }
+
+  /* ligne de confiance dans le footer */
+  var fb = $(".site-footer .footer-bottom");
+  if (fb && fb.parentNode && !$(".footer-trust", fb.parentNode)) {
+    var ft = document.createElement("div");
+    ft.className = "footer-trust";
+    ft.innerHTML = '<span>Entreprise assurée · Responsabilité Civile Professionnelle</span>' +
+      '<span>Devis gratuit &amp; sans engagement</span>' +
+      '<span>Tarif annoncé avant intervention</span>' +
+      '<span>Paiement sécurisé</span>';
+    fb.parentNode.insertBefore(ft, fb);
+  }
+})();
